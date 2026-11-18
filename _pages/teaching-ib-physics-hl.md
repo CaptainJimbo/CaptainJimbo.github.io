@@ -20,9 +20,12 @@ nav: false
   .img-credits { font-size:0.72em; color:var(--global-text-color-light,#999); margin-top:2.2rem; line-height:1.55; }
   .img-credits a { color:inherit; text-decoration:underline; }
   @media (max-width: 700px) { .ib-grid { grid-template-columns:1fr; } }
+  .stud-link { display:inline-block; border:1.5px solid var(--global-theme-color); border-radius:999px; padding:0.3rem 1.1rem; font-weight:600; text-decoration:none; margin:0.2rem 0 0.6rem; }
 </style>
 
 Notes, formulas and worked examples for **IB Physics — SL & HL**, organised by the official syllabus (5 themes, 24 sub-topics). Pick a theme, then a sub-topic.
+
+<p><a class="stud-link" href="{{ '/teaching/students/' | relative_url }}">Past-paper question bank (students only)</a></p>
 
 > <span class="hl-badge">HL</span> = Higher Level only — **SL students can skip it.** A <span class="hl-badge">+HL</span> badge means the sub-topic is shared, but has some extra HL-only content inside.
 

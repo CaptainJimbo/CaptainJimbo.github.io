@@ -17,6 +17,9 @@ nav_order: 6
   .teach-row h3 { margin: 0 0 0.2rem; color: var(--global-theme-color); font-size: 1.08em; line-height: 1.25; }
   .teach-row p { margin: 0; color: var(--global-text-color-light, #666); font-size: 0.84em; line-height: 1.35; }
   .teach-chip { display: inline-block; font-size: 0.66em; font-weight: 600; letter-spacing: 0.03em; vertical-align: middle; border: 1px solid var(--global-theme-color); color: var(--global-theme-color); border-radius: 999px; padding: 0.06rem 0.5rem; margin-left: 0.35rem; }
+  .teach-row.students { border-style:dashed; }
+  .teach-ico { width:140px; height:140px; flex:0 0 140px; border-radius:10px; display:grid; place-items:center; background:var(--global-theme-color); }
+  .teach-ico svg { width:64px; height:64px; stroke:#fff; fill:none; stroke-width:2; stroke-linecap:round; stroke-linejoin:round; }
 </style>
 
 Σημειώσεις και υλικό **Φυσικής** και **Χημείας** ανά τάξη, οργανωμένα κατά το επίσημο σχολικό βιβλίο. Διάλεξε μάθημα:
@@ -43,10 +46,15 @@ nav_order: 6
 
 <h2 class="teach-group">IGCSE · Pre-IGCSE</h2>
 <div class="teach-rows">
-<a class="teach-row" href="{{ '/teaching/igcse-maths/' | relative_url }}"><img class="teach-thumb" src="{{ '/assets/img/teach-igcse.svg' | relative_url }}" alt="IGCSE Maths & Pre-IGCSE" loading="lazy"><div><h3>IGCSE Maths <span class="teach-chip">Edexcel</span></h3><p>Key points per chapter &amp; downloadable exercise sheets with full solutions — Higher Tier, plus the Year 8 course before it (English).</p></div></a>
+<a class="teach-row" href="{{ '/teaching/igcse-maths/' | relative_url }}"><img class="teach-thumb" src="{{ '/assets/img/teach-igcse.svg' | relative_url }}" alt="IGCSE Maths & Pre-IGCSE" loading="lazy"><div><h3>IGCSE Maths <span class="teach-chip">Edexcel</span></h3><p>Key points per chapter &amp; downloadable exercise sheets with full solutions — Higher Tier, plus the Year 8 and Year 9 courses before it (English).</p></div></a>
 </div>
 
 <h2 class="teach-group">International Baccalaureate</h2>
 <div class="teach-rows">
 <a class="teach-row" href="{{ '/teaching/ib-physics-hl/' | relative_url }}"><img class="teach-thumb" src="{{ '/assets/img/teach-ib.jpg' | relative_url }}" alt="IB Physics SL & HL" loading="lazy"><div><h3>IB Physics SL &amp; HL</h3><p>Notes &amp; worked examples by syllabus topic (English).</p></div></a>
+</div>
+
+<h2 class="teach-group">Για τους μαθητές μου</h2>
+<div class="teach-rows">
+<a class="teach-row students" href="{{ '/teaching/students/' | relative_url }}"><span class="teach-ico"><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="7" y="14" width="18" height="13" rx="3"/><path d="M11 14v-4a5 5 0 0 1 10 0v4"/><circle cx="16" cy="20.5" r="1.6" fill="#fff" stroke="none"/></svg></span><div><h3>Χώρος μαθητών <span class="teach-chip">με σύνδεση</span></h3><p>Τράπεζες ασκήσεων με φίλτρα, απαντήσεις &amp; εκτύπωση — Φυσική Β′ Λυκείου Προσανατολισμού και IB Physics. Μόνο για τους μαθητές μου.</p></div></a>
 </div>

@@ -22,9 +22,12 @@ nav: false
   .al-sub a:hover { border-color:var(--global-theme-color); transform:translateY(-2px); box-shadow:0 5px 16px rgba(0,0,0,0.08); text-decoration:none; }
   @media (max-width: 700px) { .al-grid { grid-template-columns:1fr; } }
   mjx-container{max-width:100%;overflow-x:auto;overflow-y:hidden;}
+  .stud-link { display:inline-block; border:1.5px solid var(--global-theme-color); border-radius:999px; padding:0.3rem 1.1rem; font-weight:600; text-decoration:none; margin:0.2rem 0 0.6rem; }
 </style>
 
 Σημειώσεις ανά ενότητα από το [Σχολικό βιβλίο μαθητή: Φυσική Β′ Λυκείου (Ομάδας Προσανατολισμού Θετικών Σπουδών)](https://ebooks.edu.gr/ebooks/v/html/8547/2684/Fysiki_B-Lykeiou-ThSp_html-empl/){:target="_blank" rel="noopener"}, με ασκήσεις και **θέματα από την [Τράπεζα Θεμάτων](https://www.trapeza-thematon.gr/Mathima/18){:target="_blank" rel="noopener"}** λυμένα βήμα-βήμα.
+
+<p><a class="stud-link" href="{{ '/teaching/students/' | relative_url }}">Τράπεζα ασκήσεων (μόνο για μαθητές)</a></p>
 
 <div class="al-grid">
 <div class="al-card">

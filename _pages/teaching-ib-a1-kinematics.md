@@ -17,6 +17,10 @@ toc:
   .qa p { margin-top: 0.4rem; }
   .backlink { font-size: 0.85em; }
   .wip { display:inline-block; font-size:0.75em; color:var(--global-text-color-light,#828282); border:1px dashed var(--global-divider-color,#ccc); border-radius:4px; padding:0.05em 0.45em; margin-left:0.3em; }
+  .exam-prep { border:1px solid var(--global-theme-color); border-radius:12px; padding:1rem 1.3rem; margin:2rem 0 1rem; }
+  .exam-prep h4 { margin-top:0; color:var(--global-theme-color); }
+  .exam-prep .ep-btn { display:inline-block; border:1px solid var(--global-theme-color); border-radius:8px; padding:0.25rem 0.8rem; margin-right:0.5rem; text-decoration:none; font-weight:600; }
+  .exam-prep .ep-note { font-size:0.9em; color:var(--global-text-color-light,#828282); margin-bottom:0; }
 </style>
 
 <p class="backlink"><a href="{{ '/teaching/ib-physics-hl/' | relative_url }}">&larr; IB Physics SL &amp; HL</a> · Theme A — Space, time and motion</p>
@@ -150,6 +154,23 @@ The clean parabola above assumes **no air resistance**. A real projectile pushes
 <p><strong>Shorter.</strong> Drag continually opposes the motion, removing kinetic energy throughout the flight. That reduces both the horizontal distance covered and the maximum height reached, and it makes the descent steeper than the ascent — so the projectile lands closer than the no-resistance parabola predicts.</p>
 </details>
 
+<div class="exam-prep">
+<h4>Exam preparation</h4>
+<p><strong>What this sub-topic looks like in the exam.</strong> Kinematics appears in almost every paper: one to three multiple-choice questions in Paper 1A, and the opening parts of longer Paper 2 questions on forces, energy, fields or charged particles between plates (projectile motion in disguise).</p>
+<ul>
+<li><strong>Choose a positive direction and keep it.</strong> A ball thrown upwards and landing below its starting point can be solved in one step if displacement, velocity and acceleration all carry signs.</li>
+<li><strong>Graphs:</strong> gradient of displacement–time is velocity; gradient of velocity–time is acceleration; area under velocity–time is displacement; area under acceleration–time is the change in velocity.</li>
+<li><strong>Projectiles:</strong> treat horizontal (constant velocity) and vertical (constant acceleration) motion separately; the time is what links them.</li>
+<li><strong>The equations of uniform acceleration need constant acceleration.</strong> With air resistance, describe the motion in words: the acceleration is not constant.</li>
+<li><strong>"Show that" questions:</strong> write every step and give the final value to one more significant figure than the one quoted.</li>
+</ul>
+<p><a class="ep-btn" href="{{ '/teaching/ib-physics-hl/practice/?topic=A.1' | relative_url }}">Practice questions on A.1 &rarr;</a> Original exam-style questions (multiple choice and structured) with worked solutions.</p>
+<p class="ep-note"><strong>For my students:</strong> I keep a private bank of past-paper questions from 2023 to 2026, sorted by sub-topic and difficulty, with markschemes and worked solutions. It is in the <a href="{{ '/teaching/students/' | relative_url }}">student area</a> (login required).</p>
+</div>
+
+{% comment %}
+Worked examples and quick-check questions are disabled (kept for reference). Practice now lives on the exam-style practice page.
+
 #### Worked example 1 — two-phase motion
 *An object starts from rest and accelerates at $2\ \text{m/s}^2$ for $3\ \text{s}$, then travels at constant velocity for a further $4\ \text{s}$. Find its velocity after the acceleration phase and the total distance travelled.*
 
@@ -185,3 +206,5 @@ The clean parabola above assumes **no air resistance**. A real projectile pushes
 <details class="qa"><summary>Why bother distinguishing vectors from scalars?</summary>
 <p>Because direction changes the physics. Two cars moving at 50 km/h toward each other have the same <em>speed</em> but opposite <em>velocities</em> — and that difference is the whole story in a collision. Treating displacement, velocity and acceleration as vectors lets us add and subtract them correctly (including signs and components), which scalars alone can't capture.</p>
 </details>
+
+{% endcomment %}
